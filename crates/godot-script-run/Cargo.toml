@@ -1,0 +1,12 @@
+[package]
+name = "godot-script-run"
+version.workspace = true
+edition.workspace = true
+description = "Scene/node runtime for the road engine: JSON scene loading (RoadContainer/RoadPoint nodes), road mesh generation and a small script engine."
+
+[dependencies]
+godot-math = { path = "../godot-math" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
