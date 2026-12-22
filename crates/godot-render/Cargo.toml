@@ -1,0 +1,21 @@
+[package]
+name = "godot-render"
+version.workspace = true
+edition.workspace = true
+description = "Godot-editor-style viewport renderer: grid, RGB gizmo, road meshes; egui viewer + headless PNG screenshot mode."
+
+[features]
+default = ["viewer"]
+viewer = ["eframe", "egui"]
+
+[dependencies]
+godot-math = { path = "../godot-math" }
+godot-script-run = { path = "../godot-script-run" }
+png = "0.17"
+
+eframe = { version = "0.31", optional = true }
+egui = { version = "0.31", optional = true }
+
+[[bin]]
+name = "godot-render"
+path = "src/main.rs"
