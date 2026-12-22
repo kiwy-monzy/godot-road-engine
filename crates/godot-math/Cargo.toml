@@ -1,0 +1,9 @@
+[package]
+name = "godot-math"
+version.workspace = true
+edition.workspace = true
+description = "Godot-style 3D math library: Vector2/3, Basis, Transform3D, Camera projection, curves, geometry."
+
+[dependencies]
+
+[dev-dependencies]
